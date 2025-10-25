@@ -1,0 +1,7 @@
+service:
+  type: NodePort
+  port: 80
+image:
+  repository: <ton_docker_id>/datascientestapi
+  tag: ""
+
